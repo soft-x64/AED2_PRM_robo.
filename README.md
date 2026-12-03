@@ -4,7 +4,9 @@
 **Status:** versão parcial funcional (entrega de acompanhamento).
 
 ### Integrantes
-- _preencher_
+- Júlio Augusto
+- Luiz Gustavo
+- Adriano Monteiro
 
 ### Seed utilizada
 - `101` (alterar com `--seed`)
