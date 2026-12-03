@@ -58,20 +58,4 @@ proibida aparece tracejada em vermelho e o robô é desenhado ao longo do caminh
 | `experimentos.py` | execução com vários N e tabela de métricas |
 | `main.py` | fluxo principal e parâmetros de linha de comando |
 
-### O que já está pronto
-- [x] Mapa 100×100 com 10 obstáculos aleatórios (8–20) e seed configurável
-- [x] Obstáculos não cobrem S nem G e ficam dentro dos limites
-- [x] Validação do mapa (BFS em grade auxiliar; regenera se não houver caminho)
-- [x] Amostragem do PRM + S e G como vértices
-- [x] k vizinhos mais próximos e verificação de colisão por pontos intermediários
-- [x] Lista de adjacência própria com pesos euclidianos
-- [x] BFS e DFS com ordem de visita, nº de visitados, caminho e custo
-- [x] Robô 2×2 considerado na colisão (pontos, arestas e validação do mapa)
-- [x] Visualização em texto (estilo Figura 1) e com matplotlib
-- [x] Tabela de experimentos (N = 50, 100, 200, 500)
 
-### Pendente
-- [ ] Relatório e respostas das questões de análise
-- [ ] Gráficos dos experimentos (ex.: arestas × N)
-- [ ] Experimentos variando k
-- [ ] (Opcional) Dijkstra e comparação BFS × DFS × Dijkstra
